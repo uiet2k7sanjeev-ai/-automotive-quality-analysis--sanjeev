@@ -1,0 +1,21 @@
+Date,Part.Type,Production.Line,Defect.Count,Rejection.Rate,Operator,Shift
+2024-01-01,Door Panel,Line 1,5,0.02,Rajesh,A
+2024-01-02,Bumper,Line 2,8,0.05,Amit,B
+2024-01-03,Hood,Line 1,3,0.01,Vikas,A
+2024-01-04,Door Panel,Line 3,6,0.03,Suresh,C
+2024-01-05,Roof,Line 2,4,0.02,Ravi,B
+2024-01-06,Bumper,Line 1,7,0.04,Amit,A
+2024-01-07,Door Panel,Line 2,9,0.06,Rajesh,B
+2024-01-08,Hood,Line 3,2,0.01,Vikas,C
+2024-01-09,Roof,Line 1,5,0.02,Suresh,A
+2024-01-10,Door Panel,Line 2,6,0.03,Ravi,B
+2024-01-11,Bumper,Line 3,3,0.01,Amit,C
+2024-01-12,Roof,Line 1,4,0.02,Rajesh,A
+2024-01-13,Door Panel,Line 2,8,0.05,Vikas,B
+2024-01-14,Hood,Line 3,2,0.01,Suresh,C
+2024-01-15,Bumper,Line 1,6,0.03,Ravi,A
+2024-01-16,Roof,Line 2,7,0.04,Amit,B
+2024-01-17,Door Panel,Line 3,5,0.02,Rajesh,C
+2024-01-18,Hood,Line 1,3,0.01,Vikas,A
+2024-01-19,Bumper,Line 2,9,0.06,Suresh,B
+2024-01-20,Roof,Line 3,4,0.02,Ravi,C
